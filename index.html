@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>진혁이의 성장 일지</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__content">
+      <h1>진혁이의 성장 일지</h1>
+      <p>배움과 도전을 통해 성장해 온 기록을 담았습니다.</p>
+      <a class="hero__button" href="#timeline">타임라인 보기</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro" id="about">
+      <div class="section-header" data-animate>
+        <span class="eyebrow">소개</span>
+        <h2>About Me</h2>
+        <p class="section-subtitle">꾸준한 학습과 기록으로 성장하는 백엔드 & AI 개발자 지망생</p>
+      </div>
+      <div class="intro__flex" data-animate>
+        <img src="진혁이의 성장일지/images/KakaoTalk_20251112_185442683.jpg" alt="프로필 사진" class="intro__photo" />
+        <div>
+          <p>안녕하세요! 새로운 것을 배우고 공유하는 것을 좋아하는 진혁입니다.</p>
+          <p>백엔드 개발과 인공지능 분야에 관심이 많고, 꾸준한 기록을 통해 스스로의 성장을 확인하고 있습니다.</p>
+          <ul class="intro__chips">
+            <li>Python &amp; Java</li>
+            <li>ML Research</li>
+          </ul>
+          <div class="intro__meta">
+            <div class="intro__meta-item">
+              <span class="intro__meta-label">MBTI</span>
+              <span class="intro__meta-value">ISTJ</span>
+            </div>
+            <div class="intro__meta-item">
+              <span class="intro__meta-label">취미</span>
+              <span class="intro__meta-value">헬스, 풋살</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="timeline" id="timeline">
+      <div class="section-header" data-animate>
+        <span class="eyebrow">연혁</span>
+        <h2>성장 타임라인</h2>
+        <p class="section-subtitle">시간이 지날수록 더욱 깊어진 도전과 경험을 살펴보세요.</p>
+      </div>
+      <div class="timeline__filters" data-animate>
+        <button class="filter-button is-active" data-filter="all">전체</button>
+        <button class="filter-button" data-filter="학업">학업</button>
+        <button class="filter-button" data-filter="프로젝트">프로젝트</button>
+        <button class="filter-button" data-filter="병역">병역</button>
+        <button class="filter-button" data-filter="연구">연구</button>
+      </div>
+      <ol class="timeline__list">
+        <li class="timeline__item" data-tags="학업" data-animate>
+          <span class="timeline__date">2021</span>
+          <div>
+            <h3>수능 생명과학 백분위 100</h3>
+            <p>
+              생명과학 과목에서 백분위 100을 달성했습니다.
+              <a href="https://youtu.be/VbDtv0SZ2Vg?si=nNS_SCVAoqNW3QtF" target="_blank" rel="noreferrer">영상 보기</a>
+            </p>
+          </div>
+        </li>
+        <li class="timeline__item" data-tags="프로젝트" data-animate>
+          <span class="timeline__date">2022</span>
+          <div>
+            <h3>옷 색깔 매칭 웹사이트 제작</h3>
+            <p>
+              색 조합 추천 기능을 갖춘 웹사이트를 제작했습니다.
+              <a href="https://comgung.github.io/cloth-color-matching/" target="_blank" rel="noreferrer">프로젝트 바로가기</a>
+            </p>
+          </div>
+        </li>
+        <li class="timeline__item" data-tags="병역" data-animate>
+          <span class="timeline__date">2023</span>
+          <div>
+            <h3>나라 지키기</h3>
+            <p>국가의 부름을 받아 헌신한 한 해였습니다.</p>
+          </div>
+        </li>
+        <li class="timeline__item" data-tags="병역" data-animate>
+          <span class="timeline__date">2024</span>
+          <div>
+            <h3>나라 지키기</h3>
+            <p>매일을 성실하게 보내며 책임감을 키웠습니다.</p>
+          </div>
+        </li>
+        <li class="timeline__item" data-tags="연구" data-animate>
+          <span class="timeline__date">2025</span>
+          <div>
+            <h3>3계층 MLP 모델 가중치 업데이트 최적화</h3>
+            <p>모델 학습 효율을 높이는 알고리즘을 연구하고 개선했습니다.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="section-header" data-animate>
+        <span class="eyebrow">작업물</span>
+        <h2>대표 프로젝트</h2>
+        <p class="section-subtitle">기술적 호기심을 바탕으로 만든 프로젝트들을 소개합니다.</p>
+      </div>
+      <div class="projects__grid" data-animate>
+        <article class="project-card" data-tilt>
+          <h3>프로젝트 A</h3>
+          <p>사용자 친화적인 UI를 중점으로 한 웹 앱. React와 Tailwind CSS를 사용했습니다.</p>
+          <a href="#" class="projects__link">자세히 보기</a>
+        </article>
+        <article class="project-card" data-tilt>
+          <h3>프로젝트 B</h3>
+          <p>REST API와 연동되는 대시보드. 데이터 시각화와 상태 관리에 집중했습니다.</p>
+          <a href="#" class="projects__link">자세히 보기</a>
+        </article>
+        <article class="project-card" data-tilt>
+          <h3>프로젝트 C</h3>
+          <p>팀 협업으로 진행한 모바일 반응형 페이지. 디자인 시스템을 구축했습니다.</p>
+          <a href="#" class="projects__link">자세히 보기</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="section-header" data-animate>
+        <span class="eyebrow">연락하기</span>
+        <h2>Contact</h2>
+        <p class="section-subtitle">협업이나 질문이 있다면 언제든 연락 주세요.</p>
+      </div>
+      <div class="contact__grid" data-animate>
+        <div class="contact__card">
+          <h3>이메일</h3>
+          <button class="copy-button" data-copy="jinhyeok@example.com">
+            <span class="copy-button__icon" aria-hidden="true">📧</span>
+            <span class="copy-button__label">jinhyeok@example.com</span>
+          </button>
+        </div>
+        <div class="contact__card">
+          <h3>GitHub</h3>
+          <a href="https://github.com/username" target="_blank" rel="noreferrer" class="contact__link">github.com/username</a>
+        </div>
+      </div>
+      <p class="contact__status" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 진혁이의 성장 일지. All rights reserved.</p>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
+

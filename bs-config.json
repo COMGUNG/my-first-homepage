@@ -1,0 +1,10 @@
+{
+  "port": 5173,
+  "files": ["./*.html", "./*.css", "./*.js", "./진혁이의 성장일지/images/*"],
+  "server": {
+    "baseDir": "./"
+  },
+  "open": true,
+  "logLevel": "info"
+}
+
