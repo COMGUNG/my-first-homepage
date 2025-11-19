@@ -45,21 +45,9 @@ const timelineItems = [
 
 const projectCards = [
   {
-    title: "프로젝트 A",
+    title: "클라우드 메모 & ToDo",
     description:
-      "사용자 친화적인 UI를 중점으로 한 웹 앱. React와 Tailwind CSS를 사용했습니다.",
-    href: "#",
-  },
-  {
-    title: "프로젝트 B",
-    description:
-      "REST API와 연동되는 대시보드. 데이터 시각화와 상태 관리에 집중했습니다.",
-    href: "#",
-  },
-  {
-    title: "프로젝트 C",
-    description:
-      "팀 협업으로 진행한 모바일 반응형 페이지. 디자인 시스템을 구축했습니다.",
+      "운영체제에 상관없이 접속 가능한 클라우드 기반 메모·할 일 관리 서비스입니다.",
     href: "#",
   },
 ];
@@ -382,22 +370,22 @@ export default function HomePage() {
           <div className="contact__grid" data-animate>
             <div className="contact__card">
               <h3>이메일</h3>
-              <button className="copy-button" data-copy="jinhyeok@example.com" type="button">
+              <button className="copy-button" data-copy="ngjh0708@naver.com" type="button">
                 <span className="copy-button__icon" aria-hidden="true">
                   📧
                 </span>
-                <span className="copy-button__label">jinhyeok@example.com</span>
+                <span className="copy-button__label">ngjh0708@naver.com</span>
               </button>
             </div>
             <div className="contact__card">
               <h3>GitHub</h3>
               <a
-                href="https://github.com/username"
+                href="https://github.com/COMGUNG"
                 target="_blank"
                 rel="noreferrer"
                 className="contact__link"
               >
-                github.com/username
+                github.com/COMGUNG
               </a>
             </div>
           </div>
